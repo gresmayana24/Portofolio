@@ -1,190 +1,202 @@
-## Analisis Jurnal Umum Perusahaan Dagang
 
-Repository ini berisi contoh **pencatatan jurnal umum perusahaan dagang** selama periode Januari 2026 yang mencerminkan aktivitas operasional utama, mulai dari setoran modal, pembelian aset, pembelian persediaan, penjualan tunai dan kredit, pembayaran beban operasional, hingga jurnal penyesuaian akhir periode.
+Analisis Siklus Akuntansi Perusahaan Dagang (Step by Step)
+
+Repository ini berisi simulasi siklus akuntansi lengkap perusahaan dagang, mulai dari transaksi awal hingga menjadi laporan keuangan akhir periode.
+
+Project ini menunjukkan bagaimana setiap transaksi bisnis diproses secara sistematis agar menghasilkan data keuangan yang akurat, rapi, dan dapat digunakan untuk pengambilan keputusan.
+
+Apa Itu Siklus Akuntansi?
+
+Siklus akuntansi adalah rangkaian tahapan pencatatan keuangan yang dilakukan perusahaan secara berulang pada setiap periode (bulanan/tahunan).
+
+Tujuan utamanya adalah mengubah transaksi harian menjadi laporan keuangan yang informatif dan dapat dipercaya.
+
+Tahapan Siklus Akuntansi Secara Lengkap
+**1. Identifikasi Transaksi Keuangan**
+Penjelasan:
+Tahap pertama adalah mengumpulkan seluruh transaksi yang terjadi dalam kegiatan usaha.
+
+Contoh Transaksi:
+- Pemilik menyetor modal
+- Membeli persediaan barang dagang
+- Menjual barang ke pelanggan
+- Membayar gaji karyawan
+- Membayar listrik dan sewa
+- Fungsi Tahap Ini:
+- Menentukan transaksi mana yang perlu dicatat
+- Memastikan transaksi memiliki bukti pendukung
+- Menjadi dasar pencatatan akuntansi
+Output:
+Invoice, kwitansi, nota, mutasi bank, bukti kas keluar/masuk.
+
+**2. Analisis Transaksi**
+Penjelasan:
+Setelah transaksi dikumpulkan, dilakukan analisis akun apa saja yang terpengaruh dan apakah masuk sisi debit atau kredit.
+
+Contoh:
+Pembelian peralatan tunai Rp10.000.000
+
+Peralatan bertambah → Debit
+Kas berkurang → Kredit
+Fungsi Tahap Ini:
+Menentukan jurnal yang benar
+Mencegah salah klasifikasi akun
+Menjaga keseimbangan debit dan kredit
+
+**3. Pencatatan ke Jurnal Umum**
+Penjelasan:
+Semua transaksi dicatat secara urut berdasarkan tanggal ke jurnal umum.
+
+Fungsi Jurnal Umum:
+Mencatat transaksi secara kronologis
+Menjadi sumber utama pembukuan
+Mempermudah audit trail transaksi
+<img width="1076" height="238" alt="image" src="https://github.com/user-attachments/assets/ab01e4bd-987d-4188-a8de-0c5363c4c740" />
+
+**4. Posting ke Buku Besar**
+Penjelasan:
+Setelah jurnal dibuat, masing-masing akun dipindahkan ke buku besar.
+
+Fungsi Buku Besar:
+Mengetahui saldo tiap akun
+Melihat mutasi akun secara detail
+Dasar penyusunan neraca saldo
+Contoh Akun:
+Kas
+Persediaan
+Piutang
+Utang
+Modal
+Penjualan
+Beban Gaji
+
+Output:
+BUKU BESAR.xlsx
+
+**5. Menyusun Neraca Saldo**
+Penjelasan:
+Saldo akhir seluruh akun dikumpulkan dalam satu daftar.
+
+Fungsi Neraca Saldo:
+- Mengecek apakah total debit = total kredit
+- Menemukan kesalahan posting
+- Dasar jurnal penyesuaian
 
-Dokumen ini menunjukkan pemahaman terhadap **siklus akuntansi dasar**, klasifikasi akun, serta penerapan prinsip **double entry accounting** (setiap transaksi memiliki sisi debit dan kredit yang seimbang).
+Jika Tidak Seimbang:
+Berarti ada kesalahan input, posting, atau nominal.
 
----
+**6. Membuat Jurnal Penyesuaian**
+Penjelasan:
+Di akhir periode, beberapa akun harus disesuaikan agar sesuai kondisi sebenarnya.
 
-## Tujuan Pembuatan Jurnal
+Contoh Penyesuaian:
+- Sewa dibayar dimuka yang sudah terpakai
+- Penyusutan peralatan
+- Beban gaji yang belum dibayar
+- Pendapatan yang masih harus diterima
+- HPP barang terjual
 
-Jurnal umum dibuat untuk:
+Fungsi:
+- Menggunakan basis akrual
+- Menampilkan laba yang realistis
+- Menampilkan kewajiban dan aset sebenarnya
+  
+**7. Menyusun Neraca Saldo Setelah Penyesuaian**
+Penjelasan:
+Setelah jurnal penyesuaian diposting, dibuat neraca saldo baru.
 
-* Mencatat seluruh transaksi secara kronologis
-* Menjadi dasar posting ke buku besar
-* Menyusun laporan keuangan
-* Mengetahui posisi keuangan dan laba rugi perusahaan
+Fungsi:
+Menjadi dasar final laporan keuangan
+Memastikan akun sudah diperbarui
 
----
+**8. Menyusun Laporan Keuangan**
+Tahap utama dari seluruh siklus akuntansi.
 
-# Ringkasan Analisis Transaksi
+A. Laporan Laba Rugi
+Menunjukkan:
 
-## 1. Setoran Modal Awal Perusahaan
+**Pendapatan - Beban = Laba Bersih**
 
-Perusahaan menerima modal awal sebesar **Rp500.000.000** melalui rekening bank.
+Fungsi:
+Mengukur performa usaha
+Menilai profitabilitas bisnis
 
-**Dampak:**
+B. Neraca
+Menunjukkan posisi:
 
-* Aset kas/bank bertambah
-* Ekuitas pemilik bertambah
+**Aset = Liabilitas + Modal**
 
-**Makna Bisnis:**
-Menunjukkan sumber pendanaan awal perusahaan berasal dari investasi pemilik.
+Fungsi:
+Mengetahui kekayaan perusahaan
+Menilai kesehatan keuangan
 
----
+C. Perubahan Modal
+Menunjukkan perubahan modal pemilik selama periode.
 
-## 2. Pembelian Aset Tetap
+Fungsi:
+Mengetahui kenaikan/penurunan ekuitas
 
-Perusahaan membeli **peralatan kantor Rp15.000.000** melalui bank.
+**9. Jurnal Penutup**
+Penjelasan:
+Akun nominal ditutup ke modal.
 
-**Dampak:**
+Akun yang Ditutup:
+Pendapatan
+Beban
+Prive (jika ada)
 
-* Aset tetap bertambah
-* Kas/bank berkurang
+Fungsi:
+Mengembalikan saldo akun nominal ke nol
+Memulai periode baru
 
-**Makna Bisnis:**
-Investasi untuk menunjang kegiatan operasional jangka panjang.
+**10. Neraca Saldo Setelah Penutupan**
+Penjelasan:
+Memastikan akun permanen masih seimbang setelah penutupan.
 
----
+Fungsi:
+Validasi akhir siklus akuntansi
 
-## 3. Pembelian Persediaan Barang Dagang
+<img width="1093" height="591" alt="image" src="https://github.com/user-attachments/assets/0f25d25b-a01c-41fa-bb6f-1c87f344331f" />
 
-Perusahaan membeli persediaan item A dan item B dengan PPN Masukan.
+Selain pencatatan jurnal umum, project ini juga menggunakan rumus **FILTER / filtered** tools di Excel untuk memindahkan data transaksi dari jurnal umum ke buku besar secara otomatis.
+Metode ini membuat proses pembukuan menjadi lebih cepat, akurat, dan efisien karena tidak perlu melakukan input transaksi dua kali.
 
-### Item A:
+Inovasi Sistem yang Digunakan
+Auto Posting dari Jurnal Umum ke Buku Besar
+Penjelasan:
+Pada sistem manual, setelah transaksi dicatat di jurnal umum, staf akuntansi biasanya harus memindahkan ulang setiap transaksi ke buku besar akun satu per satu.
 
-* Nilai barang: Rp90.000.000
-* PPN 11%: Rp9.900.000
+Dalam project ini, proses tersebut diotomatisasi menggunakan fitur:
 
-### Item B:
+FILTER
+Lookup Formula
+Dynamic Array Excel
+Referensi antar sheet
 
-* Nilai barang: Rp70.000.000
-* PPN 11%: Rp7.700.000
+Sehingga ketika jurnal umum diisi, data buku besar akan terupdate otomatis.
 
-**Makna Bisnis:**
-Perusahaan menambah stok barang untuk dijual kembali.
+Mengapa Ini Penting?
+<img width="886" height="290" alt="image" src="https://github.com/user-attachments/assets/830d0f07-d301-4242-81a0-daff3c8c4cf5" />
 
----
+<img width="949" height="325" alt="image" src="https://github.com/user-attachments/assets/dae6dc6a-8e72-4ad7-8745-ff0bc7214694" />
 
-## 4. Penjualan Barang Dagang
+Contoh Cara Kerja Rumus FILTER
 
-### Penjualan Tunai Item B
+Saat akun Kas dipilih di sheet buku besar, maka Excel otomatis menarik seluruh transaksi akun Kas dari jurnal umum.
 
-* Penjualan Rp50.000.000
-* PPN Keluaran Rp5.500.000
-* Total kas diterima Rp55.500.000
+Contoh Formula:
+**=FILTER(JurnalUmum!A:F,JurnalUmum!B:B="Kas")**
 
-### Penjualan Kredit Item A
+Artinya:
+- Mengambil data dari sheet jurnal umum
+- Menampilkan hanya transaksi akun Kas
+- Update otomatis jika jurnal bertambah
 
-* Penjualan Rp65.000.000
-* PPN Keluaran Rp7.150.000
-* Total piutang Rp72.150.000
+**Tools Used**
+Microsoft Excel
+FILTER Formula
+Dynamic Ledger System
+Accounting Cycle Method
 
-**Makna Bisnis:**
-Menunjukkan perusahaan mampu melakukan penjualan melalui dua metode:
-
-* **Tunai** → meningkatkan kas langsung
-* **Kredit** → meningkatkan piutang usaha
-
----
-
-## 5. Pencatatan Beban Operasional
-
-### Beban Gaji
-
-Total beban gaji Rp15.000.000, namun sebagian masih terutang Rp1.000.000.
-
-### Biaya Utilitas
-
-Biaya listrik, air, dan internet sebesar Rp15.000.000.
-
-### Jasa Instalasi Listrik
-
-Biaya jasa Rp5.000.000 dipotong **PPh 23** sebesar Rp100.000.
-
-**Makna Bisnis:**
-Perusahaan telah menjalankan kewajiban operasional rutin dan memahami mekanisme pajak potong.
-
----
-
-## 6. Pembayaran Sewa Dibayar Dimuka
-
-Perusahaan membayar sewa gedung kantor 1 tahun sebesar **Rp60.000.000**.
-
-Dicatat sebagai **aset (prepaid expense)** terlebih dahulu.
-
-**Makna Bisnis:**
-Karena manfaat sewa berlaku untuk masa depan, biaya belum sepenuhnya dibebankan di bulan Januari.
-
----
-
-# Jurnal Penyesuaian Akhir Periode
-
-## 1. Beban Sewa Januari
-
-Rp5.000.000 diakui sebagai beban bulan Januari.
-
-## 2. Penyusutan Peralatan
-
-Rp2.000.000 dicatat sebagai beban penyusutan.
-
-## 3. PPh 21 Gaji
-
-Rp250.000 dicatat sebagai kewajiban pajak.
-
-## 4. Harga Pokok Penjualan (HPP)
-
-### Item A = Rp35.000.000
-
-### Item B = Rp20.000.000
-
-**Makna Bisnis:**
-Penyesuaian diperlukan agar laporan keuangan mencerminkan kondisi sebenarnya pada akhir periode.
-
----
-
-# Insight Akuntansi dari Data Ini
-
-## Kelebihan Pencatatan
-
-✅ Sudah menerapkan sistem debit-kredit seimbang
-✅ Memisahkan transaksi operasional, investasi, dan pendanaan
-✅ Memahami pajak masukan dan keluaran
-✅ Menggunakan jurnal penyesuaian
-
-## Kompetensi yang Ditunjukkan
-
-* General Journal Entry
-* Accounting Cycle
-* PPN & Withholding Tax
-* Accrual Basis Accounting
-* Cost of Goods Sold (HPP)
-* Prepaid Expense & Depreciation
-
----
-
-# Kesimpulan
-
-Jurnal umum ini menggambarkan aktivitas perusahaan dagang yang sehat dan terstruktur. Dari modal awal hingga penjualan serta penyesuaian akhir periode, seluruh transaksi dicatat sesuai prinsip akuntansi dasar.
-
-Portofolio ini menunjukkan kemampuan dalam:
-
-* Menyusun jurnal umum manual
-* Memahami alur transaksi bisnis
-* Mengelola akun beban, aset, utang, dan pendapatan
-* Menyiapkan dasar laporan keuangan perusahaan
-
----
-
-# Tools Used
-
-* Microsoft Excel
-* Accounting Logic
-* Financial Reporting Structure
-
----
-
-# Author
-
-**Gres Mayana Nagatri**
-
+**Author**
+GRES MAYANA NAGATRI
