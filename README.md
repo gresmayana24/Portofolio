@@ -12,6 +12,7 @@ Siklus akuntansi adalah rangkaian tahapan pencatatan keuangan yang dilakukan per
 Tujuan utamanya adalah mengubah transaksi harian menjadi laporan keuangan yang informatif dan dapat dipercaya.
 
 Tahapan Siklus Akuntansi Secara Lengkap
+
 **1. Identifikasi Transaksi Keuangan**
 Penjelasan:
 Tahap pertama adalah mengumpulkan seluruh transaksi yang terjadi dalam kegiatan usaha.
